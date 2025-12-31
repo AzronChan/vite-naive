@@ -1,0 +1,7 @@
+node_modules
+*.obj
+*.pcd
+debug.log
+
+dist/
+node_modules
